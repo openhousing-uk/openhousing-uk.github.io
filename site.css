@@ -57,6 +57,8 @@ h2{font-size:clamp(28px,3.4vw,38px)}
 .status{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--homes)}
 .status::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}
 .project h3{font-size:28px}
+.ptitle{display:flex;align-items:center;gap:14px}
+.ptitle img{width:44px;height:45px;flex:none}
 .project p{margin:0}
 .links{display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:600}
 .facts{background:var(--homes-soft);padding:30px 32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;align-content:center}
