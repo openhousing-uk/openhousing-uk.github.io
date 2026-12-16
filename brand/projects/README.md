@@ -7,6 +7,7 @@ Each Open Housing project uses the same open-outline house, with what's inside i
 | Open Housing Operating Model (`model/`) | The tiles, as in the Open Housing logo |
 | Housing clocks (`clocks/`) | A clock face |
 | Housing updates (`updates/`) | A speech bubble with three tiles |
+| Open Housing connector (`connector/`) | A plug, its cable leaving through the gap in the outline |
 
 The site headers keep the Open Housing logo, so every project is visibly part of one family. The project marks are for browser tab icons, phone home screens, and next to a project's name, as on this homepage.
 
